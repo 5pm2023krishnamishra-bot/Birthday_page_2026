@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Make a Wish</title>
+
+  <link rel="stylesheet" href="wish.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="card">
+    <h1>Make a Wish!</h1>
+    <p class="intro">Close your eyes, think of something wonderful, and tap the button. ✨</p>
+
+    <div class="cake" aria-label="A little birthday cake with a candle">
+      <div class="flame" id="flame"></div>
+      <div class="candle"></div>
+      <div class="cake-top"></div>
+      <div class="cake-body"></div>
+      <div class="plate"></div>
+    </div>
+
+    <button id="wish-button" type="button">I made a wish</button>
+
+    <p class="wish-message" id="wish-message" aria-live="polite">
+      Your wish is on its way. May your year be full of joy, love, and lovely surprises! 💖
+    </p>
+
+    <a class="back-link" href="reasons.html">Back to your reasons</a>
+  </main>
+
+  <script>
+    const button = document.getElementById("wish-button");
+    const flame = document.getElementById("flame");
+    const message = document.getElementById("wish-message");
+
+    button.addEventListener("click", () => {
+      flame.classList.add("blown-out");
+      message.classList.add("show");
+      button.textContent = "Wish sent 💖";
+      button.disabled = true;
+    });
+  </script>
+  <audio id="birthday-song" src="Apna Bana Le - Bhediya (Official Lyrics Video) Varun Dhawan, Kriti S ｜ Sachin-J, Arijit S, Amitabh B.mp3" autoplay loop></audio>
+</body>
+</html>

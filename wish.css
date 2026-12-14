@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #fff0f5, #ffe0ea);
+  color: #6d3154;
+  font-family: "Poppins", sans-serif;
+}
+
+.card {
+  width: min(600px, 100%);
+  padding: 36px 28px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.88);
+  border: 3px solid #f2a7c2;
+  border-radius: 28px;
+  box-shadow: 0 12px 35px rgba(109, 49, 84, 0.16);
+}
+
+h1 {
+  margin: 0;
+  color: #c44575;
+  font: 2.7rem "Lobster", cursive;
+}
+
+.intro {
+  margin: 14px 0 30px;
+  line-height: 1.7;
+}
+
+.cake {
+  position: relative;
+  width: 190px;
+  height: 190px;
+  margin: 0 auto 20px;
+}
+
+.candle {
+  position: absolute;
+  z-index: 2;
+  top: 22px;
+  left: 88px;
+  width: 14px;
+  height: 58px;
+  background: repeating-linear-gradient(
+     to bottom,
+    #fff 0 10px,
+    #f2a7c2 10px 20px
+  );
+  border-radius: 5px;
+}
+
+.flame {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 87px;
+  width: 16px;
+  height: 24px;
+  background: #ffb347;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  box-shadow: 0 0 18px #ffb347;
+  animation: flicker 700ms infinite alternate;
+}
+
+.flame.blown-out {
+  display: none;
+}
+
+.cake-top {
+  position: absolute;
+  top: 75px;
+  left: 35px;
+  width: 120px;
+  height: 28px;
+  background: #f2a7c2;
+  border-radius: 50%;
+}
+
+.cake-body {
+  position: absolute;
+  top: 88px;
+  left: 40px;
+  width: 110px;
+  height: 58px;
+  background: #c44575;
+  border-radius: 8px 8px 18px 18px;
+}
+
+.plate {
+  position: absolute;
+  bottom: 24px;
+  left: 20px;
+  width: 150px;
+  height: 18px;
+  background: #ffe0ea;
+  border: 2px solid #f2a7c2;
+  border-radius: 50%;
+}
+
+button {
+  padding: 12px 24px;
+  color: white;
+  background: #b83b68;
+  border: 2px solid #922d53;
+  border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(109, 49, 84, 0.2);
+}
+
+button:hover:not(:disabled) {
+  background: #922d53;
+}
+
+button:disabled {
+  opacity: 0.8;
+  cursor: default;
+}
+
+.wish-message {
+  max-height: 0;
+  margin: 0;
+  overflow: hidden;
+  opacity: 0;
+  line-height: 1.7;
+  transition: max-height 800ms ease, opacity 800ms ease, margin 800ms ease;
+}
+
+.wish-message.show {
+  max-height: 120px;
+  margin: 22px 0;
+  opacity: 1;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #922d53;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+@keyframes flicker {
+  from { transform: rotate(-45deg) scale(1); }
+  to { transform: rotate(-45deg) scale(1.12); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
