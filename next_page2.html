@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Birthday Message</title>
+
+  <link rel="stylesheet" href="stylenext2.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main class="message-card">
+    <h1>Happiest Birthday meri jaan 🥹💋🫶 !</h1>
+
+    <p class="message-line">I hope your life is filled with smiles and sweet surprises.</p>
+    <p class="message-line">You bring so much love and happiness to the people around you.</p>
+    <p class="message-line">May your birthday be as special and amazing as you are.</p>
+    <p class="message-line">I wish you endless joy, laughter, and all the wonderful things life has to offer.</p>
+    <p class="message-line">May the year ahead bring you beautiful moments and lovely memories.</p>
+    <p class="message-line">I wish we always have moments like these and even more beautiful together.</p>
+    <p class="message-line">Keep shining and being wonderfully you.</p>
+    <p class="message-line">Wishing you the happiest birthday, today and always!</p>
+    <p class="message-line">I love you so much babbbbyyyyyyy 🫂💗🥹</p>
+    <p class="message-line">muuaaahhhhhhhhh 💋💋💋💋💋💋💋💋💋</p>
+
+    <div class="heart">♥</div>
+    <audio id="birthday-song" src="Agar Tum Saath Ho Tamasha 320 Kbps.mp3" autoplay loop></audio>
+        <button onclick="document.getElementById('birthday-song').play()">
+         Play the song
+        </button>
+  </main>
+    <a class = "button" href ="reasons.html">Press to see more 🫣</a>
+  <script>
+    const lines = document.querySelectorAll(".message-line");
+
+    lines.forEach((line, index) => {
+      setTimeout(() => {
+        line.classList.add("visible");
+      }, 2700 * (index + 1));
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reasons You're Special</title>
+  <link rel="stylesheet" href="reasons.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="card">
+    <h1>Reasons You're Special</h1>
+    <p class="intro">A little reminder of what makes you wonderful 💖</p>
+
+    <div class="reason-box" aria-live="polite">
+      <span class="number" id="reason-number">Ready?</span>
+      <p id="reason-text">Tap the button to reveal your first reason.</p>
+    </div>
+
+    <button id="reveal-button" type="button">Reveal a reason</button>
+    <p class="counter" id="counter">There are 8 little reasons waiting for you</p>
+
+    <a class="back-link" href="next_page.html">Back to your message</a>
+  </main>
+
+  <script>
+    const reasons = [
+      "Your smile can make an ordinary day feel brighter.",
+      "You make my day just by your one sentence or word 🫠.",
+      "You go through too much still you choose me 🥹🫂.",
+      "I disappointed you too many times still you stay with me 😭🫂.",
+      "You have an incredible ability to see the good in everyone(that is wrong sometimes 🥲).",
+      "You make me feel appreciated and loved 🥹💋🫂.",  
+      "You have two delicious mangoes🫣😋.",
+      "You are toooooooooo much hot my hotiieee 🥵💋."
+    ];
+
+    let currentReason = 0;
+    const number = document.getElementById("reason-number");
+    const text = document.getElementById("reason-text");
+    const button = document.getElementById("reveal-button");
+    const counter = document.getElementById("counter");
+
+    button.addEventListener("click", () => {
+      if (currentReason < reasons.length) {
+        number.textContent = `Reason ${currentReason + 1}`;
+        text.textContent = reasons[currentReason];
+        currentReason++;
+
+        if (currentReason === reasons.length) {
+          button.textContent = "All revealed 💖";
+          button.disabled = true;
+          counter.textContent = "And there are a million more reasons!";
+        } else {
+          counter.textContent = `${reasons.length - currentReason} more reasons waiting`;
+        }
+      }
+    });
+  </script>
+  <a class="button" href="wish.html">Make a Wish</a>
+  <audio id="birthday-song" src="Tum Bin - Sanam Re (Shreya Ghoshal) 190Kbps.mp3" autoplay loop></audio>
+</body>
+</html>

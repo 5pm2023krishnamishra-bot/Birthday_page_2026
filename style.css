@@ -1,0 +1,50 @@
+body {
+  background-color: #FFF0F5;
+  color: #6D3154;
+}
+
+h1 {
+  color: #C44575;
+  text-align: center;
+  font-family: "Lobster", cursive;
+}
+
+.curved-title {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.curved-title text {
+  fill: #C44575;
+  font-family: "Lobster", cursive;
+  font-size: 42px;
+}
+
+.button {
+  display: block;
+  width: fit-content;
+  padding: 12px 22px;
+  margin: 20px auto;
+  background-color: #B83B68;
+  color: #FFFFFF;
+  text-decoration: none;
+  border: 2px solid #922D53;
+  border-radius: 999px;
+  box-shadow: 0 4px 10px rgba(109, 49, 84, 0.2);
+}
+
+.button:hover {
+  background-color: #922D53;
+}
+
+.pic1 {
+  display: block;
+  margin: 0 auto;
+  border: 9px solid #F2A7C2;
+  border-radius: 32px;
+  box-shadow:
+    0 0 0 4px #FFE0EA,
+    0 8px 22px rgba(109, 49, 84, 0.2);
+}
